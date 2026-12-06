@@ -3,10 +3,10 @@
 #### 👷 Check out what I'm currently working on
 
 - [badger-cub](https://github.com/badger-boards/badger-cub) - An open source E-ink badge that follows you where a badge does. (2 weeks ago)
-- [Badger-Cub-Firmware](https://github.com/badger-boards/Badger-Cub-Firmware) - The rust-powered firmware used to drive the Badger Cub, my E-Ink keychain. (2 weeks ago)
+- [Badger-Cub-Firmware](https://github.com/badger-boards/Badger-Cub-Firmware) - The rust-powered firmware used to drive the Badger Cub, my E-Ink keychain. (3 weeks ago)
 - [Castaway-Vizio](https://github.com/basil-squared/Castaway-Vizio) - Persistent UI Hijack & RCE for Vizio SmartCast (Chromium 72) (CVE Pending) (1 month ago)
 - [rpgjavathing](https://github.com/basil-squared/rpgjavathing) -  (3 months ago)
-- [amethyst_applications](https://github.com/basil-squared/amethyst_applications) - Makes amethyst more useful in a fun and memorable way. (3 months ago)
+- [amethyst_applications](https://github.com/basil-squared/amethyst_applications) - Makes amethyst more useful in a fun and memorable way. (4 months ago)
 - [sinister-minds-discs](https://github.com/basil-squared/sinister-minds-discs) - a mod for Minecraft Fabric 1.21.11 that adds the tracks of Sinister Minds to Minecraft, because I like the songs. and Evil (4 months ago)
 - [Charcuterie](https://github.com/basil-squared/Charcuterie) - A balatro mod of epic proportions. (4 months ago)
 - [.github](https://github.com/rift-collective/.github) -  (5 months ago)
@@ -66,7 +66,7 @@
 
 #### ⭐ Recent Stars
 
-- [tiktok-voice](https://github.com/oscie57/tiktok-voice) - Simple Python script to interact with the TikTok TTS API (4 months ago)
+- [tiktok-voice](https://github.com/oscie57/tiktok-voice) - Simple Python script to interact with the TikTok TTS API (5 months ago)
 - [mana](https://github.com/andrewgioia/mana) - Magic: the Gathering mana symbol pictographic font (8 months ago)
 - [Partner-API](https://github.com/Icecanno/Partner-API) - A Fun-filled Vanilla Balatro Content API Mod (2 years ago)
 - [CardSleeves](https://github.com/larswijn/CardSleeves) - CardSleeves Balatro Mod (2 years ago)
