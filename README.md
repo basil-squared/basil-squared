@@ -11,7 +11,7 @@
 - [Charcuterie](https://github.com/basil-squared/Charcuterie) - A balatro mod of epic proportions. (5 months ago)
 - [.github](https://github.com/rift-collective/.github) -  (5 months ago)
 - [Low-Tide](https://github.com/basil-squared/Low-Tide) -  (5 months ago)
-- [Voidweave](https://github.com/basil-squared/Voidweave) - Relay server software that powers Voidmat (5 months ago)
+- [Voidweave](https://github.com/basil-squared/Voidweave) - Relay server software that powers Voidmat (6 months ago)
 
 #### 🌱 My latest projects
 
@@ -67,7 +67,7 @@
 #### ⭐ Recent Stars
 
 - [tiktok-voice](https://github.com/oscie57/tiktok-voice) - Simple Python script to interact with the TikTok TTS API (5 months ago)
-- [mana](https://github.com/andrewgioia/mana) - Magic: the Gathering mana symbol pictographic font (8 months ago)
+- [mana](https://github.com/andrewgioia/mana) - Magic: the Gathering mana symbol pictographic font (9 months ago)
 - [Partner-API](https://github.com/Icecanno/Partner-API) - A Fun-filled Vanilla Balatro Content API Mod (2 years ago)
 - [CardSleeves](https://github.com/larswijn/CardSleeves) - CardSleeves Balatro Mod (2 years ago)
 - [smods](https://github.com/Steamodded/smods) - A Balatro Modding Framework (2 years ago)
