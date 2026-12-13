@@ -3,7 +3,7 @@
 #### 👷 Check out what I'm currently working on
 
 - [badger-cub](https://github.com/badger-boards/badger-cub) - An open source E-ink badge that follows you where a badge does. (3 weeks ago)
-- [Badger-Cub-Firmware](https://github.com/badger-boards/Badger-Cub-Firmware) - The rust-powered firmware used to drive the Badger Cub, my E-Ink keychain. (3 weeks ago)
+- [Badger-Cub-Firmware](https://github.com/badger-boards/Badger-Cub-Firmware) - The rust-powered firmware used to drive the Badger Cub, my E-Ink keychain. (4 weeks ago)
 - [Castaway-Vizio](https://github.com/basil-squared/Castaway-Vizio) - Persistent UI Hijack & RCE for Vizio SmartCast (Chromium 72) (CVE Pending) (1 month ago)
 - [rpgjavathing](https://github.com/basil-squared/rpgjavathing) -  (3 months ago)
 - [amethyst_applications](https://github.com/basil-squared/amethyst_applications) - Makes amethyst more useful in a fun and memorable way. (4 months ago)
