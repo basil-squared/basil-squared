@@ -6,12 +6,12 @@
 - [Badger-Cub-Firmware](https://github.com/badger-boards/Badger-Cub-Firmware) - The rust-powered firmware used to drive the Badger Cub, my E-Ink keychain. (1 month ago)
 - [Castaway-Vizio](https://github.com/basil-squared/Castaway-Vizio) - Persistent UI Hijack & RCE for Vizio SmartCast (Chromium 72) (CVE Pending) (1 month ago)
 - [rpgjavathing](https://github.com/basil-squared/rpgjavathing) -  (3 months ago)
-- [amethyst_applications](https://github.com/basil-squared/amethyst_applications) - Makes amethyst more useful in a fun and memorable way. (4 months ago)
 - [sinister-minds-discs](https://github.com/basil-squared/sinister-minds-discs) - a mod for Minecraft Fabric 1.21.11 that adds the tracks of Sinister Minds to Minecraft, because I like the songs. and Evil (4 months ago)
 - [Charcuterie](https://github.com/basil-squared/Charcuterie) - A balatro mod of epic proportions. (5 months ago)
 - [.github](https://github.com/rift-collective/.github) -  (5 months ago)
 - [Low-Tide](https://github.com/basil-squared/Low-Tide) -  (5 months ago)
 - [Voidweave](https://github.com/basil-squared/Voidweave) - Relay server software that powers Voidmat (6 months ago)
+- [fidely-ui](https://github.com/fidely-ui/fidely-ui) - Build Ready React applications. (9 months ago)
 
 #### 🌱 My latest projects
 
